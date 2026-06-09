@@ -135,12 +135,12 @@ struct  _UeInfoM
   /*
    * specific ue's measurements (these will come from the gnb)
    */
-  protobuf_c_boolean has_meas_type_1;
-  float meas_type_1;
-  protobuf_c_boolean has_meas_type_2;
-  float meas_type_2;
-  protobuf_c_boolean has_meas_type_3;
-  float meas_type_3;
+  protobuf_c_boolean has_rsrp;
+  float rsrp;
+  protobuf_c_boolean has_sinr;
+  float sinr;
+  protobuf_c_boolean has_prb_utilization;
+  float prb_utilization;
   /*
    * specific ue's propoerties (these will be set by the xapp and sent to gnb)
    */

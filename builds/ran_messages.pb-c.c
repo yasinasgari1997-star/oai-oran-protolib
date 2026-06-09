@@ -605,36 +605,36 @@ static const ProtobufCFieldDescriptor ue_info_m__field_descriptors[6] =
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
-    "meas_type_1",
+    "rsrp",
     2,
     PROTOBUF_C_LABEL_OPTIONAL,
     PROTOBUF_C_TYPE_FLOAT,
-    offsetof(UeInfoM, has_meas_type_1),
-    offsetof(UeInfoM, meas_type_1),
+    offsetof(UeInfoM, has_rsrp),
+    offsetof(UeInfoM, rsrp),
     NULL,
     NULL,
     0,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
-    "meas_type_2",
+    "sinr",
     3,
     PROTOBUF_C_LABEL_OPTIONAL,
     PROTOBUF_C_TYPE_FLOAT,
-    offsetof(UeInfoM, has_meas_type_2),
-    offsetof(UeInfoM, meas_type_2),
+    offsetof(UeInfoM, has_sinr),
+    offsetof(UeInfoM, sinr),
     NULL,
     NULL,
     0,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
-    "meas_type_3",
+    "prb_utilization",
     4,
     PROTOBUF_C_LABEL_OPTIONAL,
     PROTOBUF_C_TYPE_FLOAT,
-    offsetof(UeInfoM, has_meas_type_3),
-    offsetof(UeInfoM, meas_type_3),
+    offsetof(UeInfoM, has_prb_utilization),
+    offsetof(UeInfoM, prb_utilization),
     NULL,
     NULL,
     0,             /* flags */
@@ -666,12 +666,12 @@ static const ProtobufCFieldDescriptor ue_info_m__field_descriptors[6] =
   },
 };
 static const unsigned ue_info_m__field_indices_by_name[] = {
-  1,   /* field[1] = meas_type_1 */
-  2,   /* field[2] = meas_type_2 */
-  3,   /* field[3] = meas_type_3 */
+  3,   /* field[3] = prb_utilization */
   4,   /* field[4] = prop_1 */
   5,   /* field[5] = prop_2 */
   0,   /* field[0] = rnti */
+  1,   /* field[1] = rsrp */
+  2,   /* field[2] = sinr */
 };
 static const ProtobufCIntRange ue_info_m__number_ranges[1 + 1] =
 {
